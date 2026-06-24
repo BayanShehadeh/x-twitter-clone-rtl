@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="en" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=IBM+Plex+Mono:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- https://heroicons.com/ -->
+    <div class="app">
+      <!-- Mobile drawer backdrop: click outside sidebar to close -->
+      <div class="sidebar-overlay" aria-hidden="true"></div>
+
+      <nav class="sidebar" id="sidebar-nav">
+        <div class="x-logo">𝕏</div>
+
+        <a href="#" class="nav-item active">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M22.46 7.57L12.357 2.115a.75.75 0 00-.714 0L1.543 7.57A1.75 1.75 0 00.75 9.098V21.25c0 .966.784 1.75 1.75 1.75H9a.75.75 0 00.75-.75v-5.5h4.5v5.5c0 .414.336.75.75.75h6.5c.966 0 1.75-.784 1.75-1.75V9.098a1.75 1.75 0 00-.793-1.528z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> الرئيسية</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.814 5.262l4.276 4.276a.75.75 0 01-1.06 1.06l-4.276-4.276A8.464 8.464 0 0110.25 18.75c-4.694 0-8.5-3.806-8.5-8.5z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> استكشاف</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M11.996 2c-4.062 0-7.49 3.021-7.999 7.051L2.866 13H1.5a.75.75 0 000 1.5h21a.75.75 0 000-1.5h-1.366l-1.131-3.949C19.486 5.021 16.059 2 11.996 2zM7.5 19.25c0 2.347 1.979 4.25 4.5 4.25s4.5-1.903 4.5-4.25V19h-9v.25z"
+              />
+            </svg>
+            <span class="notif-dot">1</span>
+          </div>
+          <span class="nav-label"> الاشعارات</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M1.998 5.5c0-1.381 1.119-2.5 2.5-2.5h15c1.381 0 2.5 1.119 2.5 2.5v13c0 1.381-1.119 2.5-2.5 2.5H13.5l-4 4v-4H4.498c-1.381 0-2.5-1.119-2.5-2.5v-13z"
+              />
+            </svg>
+
+            <span class="notif-dot">1</span>
+          </div>
+          <span class="nav-label"> الرسائل</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> المحفوظات</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M2.01 6.01C2.01 4.35 3.36 3 5.02 3h14c1.66 0 3 1.35 3 3.01v.39L12 11.77 2.01 6.4v-.39zm0 2.39V18c0 1.66 1.34 3.01 3 3.01h14c1.66 0 3-1.35 3-3.01V8.4l-10 5.38L2.01 8.4z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> استديو المبدع</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> بريميوم</span>
+          <span class="nav-premium-badge"> 50% خصم</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M5.651 19h12.698c-.337-1.8-1.023-3.21-1.945-4.19C15.318 13.65 13.838 13 12 13s-3.317.65-4.404 1.81c-.922.98-1.608 2.39-1.945 4.19zm.486-5.56C7.627 11.85 9.648 11 12 11s4.373.85 5.863 2.44c1.477 1.58 2.366 3.8 2.632 6.46l.11 1.1H3.395l.11-1.1c.266-2.66 1.155-4.88 2.632-6.46zM12 4c-1.105 0-2 .895-2 2s.895 2 2 2 2-.895 2-2-.895-2-2-2zM8 6c0-2.21 1.791-4 4-4s4 1.79 4 4-1.791 4-4 4-4-1.79-4-4z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> ملفي الشخصي</span>
+        </a>
+
+        <a href="#" class="nav-item">
+          <div class="nav-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M3.75 12c0-.966.784-1.75 1.75-1.75s1.75.784 1.75 1.75-.784 1.75-1.75 1.75S3.75 12.966 3.75 12zm8.75 0c0-.966.784-1.75 1.75-1.75s1.75.784 1.75 1.75-.784 1.75-1.75 1.75S12.5 12.966 12.5 12zm8.75 0c0-.966.784-1.75 1.75-1.75s1.75.784 1.75 1.75-.784 1.75-1.75 1.75S21.25 12.966 21.25 12z"
+              />
+            </svg>
+          </div>
+          <span class="nav-label"> المزيد</span>
+        </a>
+        <button class="post-btn">نشر</button>
+
+        <div class="sidebar-user">
+          <div class="user-avatar">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="1.5"
+              stroke="currentColor"
+              class="size-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.75 6a3.75 3.75 0 1 1-7.5 0 3.75 3.75 0 0 1 7.5 0ZM4.501 20.118a7.5 7.5 0 0 1 14.998 0A17.933 17.933 0 0 1 12 21.75c-2.676 0-5.216-.584-7.499-1.632Z"
+              />
+            </svg>
+          </div>
+          <div class="user-names">
+            <div class="user-display">Bayan Shehadeh</div>
+            <div class="user-handle">@bayan_shehadeh</div>
+          </div>
+          <div class="user-more">...</div>
+        </div>
+      </nav>
+
+      <main class="feed">
+        <!-- Hamburger menu: visible only below 1024px, toggles sidebar drawer -->
+        <div class="mobile-top-bar">
+          <button
+            class="menu-btn"
+            type="button"
+            aria-label="فتح القائمة"
+            aria-expanded="false"
+            aria-controls="sidebar-nav"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M3 6.75h18v1.5H3v-1.5zm0 5.25h18v1.5H3V12zm0 5.25h18v1.5H3v-1.5z"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <div class="feed-tabs">
+          <div class="tab">لك</div>
+          <div class="tab active">المتابعون</div>
+        </div>
+
+        <div class="compose">
+          <div class="compose-avatar">👨‍💻</div>
+          <div class="compose-body">
+            <textarea
+              class="compose-input"
+              placeholder="اكتب تغريدك هنا"
+              name=""
+              id=""
+              rows="2"
+            ></textarea>
+            <div class="compose-footer">
+              <div class="compose-tools">
+                <button class="ctool" title="صورة">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zm2 0V18.5c0 .276.224.5.5.5H14l-4.032-4.51a.5.5 0 00-.777.04L8 16.5l-1.54-1.948a.5.5 0 00-.773-.01L4 16.5V5.5c0-.276.224-.5.5-.5h13c.276 0 .5.224.5.5V16l-2.21-2.794a.5.5 0 00-.79 0L9.5 19H18.5c.276 0 .5-.224.5-.5V5.5c0-.276-.224-.5-.5-.5h-13c-.276 0-.5.224-.5.5zm8.5 4c0 .828-.672 1.5-1.5 1.5S10.5 10.328 10.5 9.5 11.172 8 12 8s1.5.672 1.5 1.5z"
+                    />
+                  </svg>
+                </button>
+                <button class="ctool" title="GIF">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M3 5.5C3 4.119 4.119 3 5.5 3h13C19.881 3 21 4.119 21 5.5v13c0 1.381-1.119 2.5-2.5 2.5h-13C4.119 21 3 19.881 3 18.5v-13zM5.5 5c-.276 0-.5.224-.5.5v13c0 .276.224.5.5.5h13c.276 0 .5-.224.5-.5v-13c0-.276-.224-.5-.5-.5h-13zM8 8.5c0-.552.448-1 1-1h6c.552 0 1 .448 1 1v7c0 .552-.448 1-1 1H9c-.552 0-1-.448-1-1v-7zm1.5.5v6h5V9H9.5z"
+                    />
+                  </svg>
+                </button>
+                <button class="ctool" title="استطلاع">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M2 6c0-1.105.895-2 2-2h16c1.105 0 2 .895 2 2v5.5H2V6zm0 7.5V18c0 1.105.895 2 2 2h16c1.105 0 2-.895 2-2v-4.5H2z"
+                    />
+                  </svg>
+                </button>
+                <button class="ctool" title="ايموجي">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M8 9.5C8 8.119 8.672 7 9.5 7S11 8.119 11 9.5 10.328 12 9.5 12 8 10.881 8 9.5zm6.5 0c0-1.381.672-2.5 1.5-2.5s1.5 1.119 1.5 2.5-.672 2.5-1.5 2.5-1.5-1.119-1.5-2.5zM12 22.25c-5.652 0-10.25-4.598-10.25-10.25S6.348 1.75 12 1.75 22.25 6.348 22.25 12 17.652 22.25 12 22.25zm0-18.5C7.176 3.75 3.75 7.176 3.75 12S7.176 20.25 12 20.25s8.25-3.426 8.25-8.25S16.824 3.75 12 3.75zm0 14.5c-2.33 0-4.374-1.3-5.47-3.236a.75.75 0 111.31-.734C8.763 15.643 10.27 16.75 12 16.75s3.237-1.107 4.16-2.47a.75.75 0 011.31.734C16.374 16.95 14.33 18.25 12 18.25z"
+                    />
+                  </svg>
+                </button>
+                <button class="ctool" title="جدولة">
+                  <svg viewBox="0 0 24 24">
+                    <path
+                      d="M12 22.75C6.072 22.75 1.25 17.928 1.25 12S6.072 1.25 12 1.25 22.75 6.072 22.75 12 17.928 22.75 12 22.75zm0-20C6.9 2.75 2.75 6.9 2.75 12S6.9 21.25 12 21.25s9.25-4.15 9.25-9.25S17.1 2.75 12 2.75zM17.207 16.273l-5.457-3.305V7a.75.75 0 00-1.5 0v6.5l5.957 3.607a.75.75 0 001.0-1.107.72.72 0 00-.0-.727z"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <button class="compose-post-btn">نشر</button>
+            </div>
+          </div>
+        </div>
+
+        <article class="tweet">
+          <div class="t-avatar">👨‍💻</div>
+          <div class="t-body">
+            <div class="t-head">
+              <span class="t-name">نزار قباني</span>
+              <svg class="x-verified" viewBox="0 0 24 24" fill="#1d9bf0">
+                <path
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+              <span class="t-handle"> @nazarqabani </span>
+              <span class="t-dot">.</span>
+              <span class="t-time"> 10 دق</span>
+              <span class="t-more">...</span>
+            </div>
+            <div class="t-text">
+              ياشام يا شامة الدنيا ووردتها يامن بحسنك أوجعتي الأزاميلا <br />
+              وددت لو زرعوني فيك مأذنة أو علقوني على الأبواب قنديلا
+            </div>
+            <div class="t-actions">
+              <button class="act reply">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z"
+                  />
+                </svg>
+              </button>
+              <button class="act retweet">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act like">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"
+                  />
+                </svg>
+              </button>
+              <button class="act views">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act bookmark">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5z"
+                  />
+                </svg>
+              </button>
+              <button class="act share">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tweet">
+          <div class="t-avatar">👨‍💻</div>
+          <div class="t-body">
+            <div class="t-head">
+              <span class="t-name">نزار قباني</span>
+              <svg class="x-verified" viewBox="0 0 24 24" fill="#1d9bf0">
+                <path
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+              <span class="t-handle"> @nazarqabani </span>
+              <span class="t-dot">.</span>
+              <span class="t-time"> 10 دق</span>
+              <span class="t-more">...</span>
+            </div>
+            <div class="t-text">
+              ياشام يا شامة الدنيا ووردتها يامن بحسنك أوجعتي الأزاميلا <br />
+              وددت لو زرعوني فيك مأذنة أو علقوني على الأبواب قنديلا
+            </div>
+            <div class="t-actions">
+              <button class="act reply">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z"
+                  />
+                </svg>
+              </button>
+              <button class="act retweet">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act like">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"
+                  />
+                </svg>
+              </button>
+              <button class="act views">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act bookmark">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5z"
+                  />
+                </svg>
+              </button>
+              <button class="act share">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tweet">
+          <div class="t-avatar">👨‍💻</div>
+          <div class="t-body">
+            <div class="t-head">
+              <span class="t-name">نزار قباني</span>
+              <svg class="x-verified" viewBox="0 0 24 24" fill="#1d9bf0">
+                <path
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+              <span class="t-handle"> @nazarqabani </span>
+              <span class="t-dot">.</span>
+              <span class="t-time"> 10 دق</span>
+              <span class="t-more">...</span>
+            </div>
+            <div class="t-text">
+              ياشام يا شامة الدنيا ووردتها يامن بحسنك أوجعتي الأزاميلا <br />
+              وددت لو زرعوني فيك مأذنة أو علقوني على الأبواب قنديلا
+            </div>
+            <div class="t-actions">
+              <button class="act reply">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z"
+                  />
+                </svg>
+              </button>
+              <button class="act retweet">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act like">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"
+                  />
+                </svg>
+              </button>
+              <button class="act views">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act bookmark">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5z"
+                  />
+                </svg>
+              </button>
+              <button class="act share">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tweet">
+          <div class="t-avatar">👨‍💻</div>
+          <div class="t-body">
+            <div class="t-head">
+              <span class="t-name">نزار قباني</span>
+              <svg class="x-verified" viewBox="0 0 24 24" fill="#1d9bf0">
+                <path
+                  d="M22.25 12c0-1.43-.88-2.67-2.19-3.34.46-1.39.2-2.9-.81-3.91s-2.52-1.27-3.91-.81c-.66-1.31-1.91-2.19-3.34-2.19s-2.67.88-3.33 2.19c-1.4-.46-2.91-.2-3.92.81s-1.26 2.52-.8 3.91c-1.31.67-2.2 1.91-2.2 3.34s.89 2.67 2.2 3.34c-.46 1.39-.21 2.9.8 3.91s2.52 1.26 3.91.81c.67 1.31 1.91 2.19 3.34 2.19s2.68-.88 3.34-2.19c1.39.45 2.9.2 3.91-.81s1.27-2.52.81-3.91c1.31-.67 2.19-1.91 2.19-3.34zm-11.71 4.2L6.8 12.46l1.41-1.42 2.26 2.26 4.8-5.23 1.47 1.36-6.2 6.77z"
+                />
+              </svg>
+              <span class="t-handle"> @nazarqabani </span>
+              <span class="t-dot">.</span>
+              <span class="t-time"> 10 دق</span>
+              <span class="t-more">...</span>
+            </div>
+            <div class="t-text">
+              ياشام يا شامة الدنيا ووردتها يامن بحسنك أوجعتي الأزاميلا <br />
+              وددت لو زرعوني فيك مأذنة أو علقوني على الأبواب قنديلا
+            </div>
+            <div class="t-actions">
+              <button class="act reply">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M1.751 10c0-4.42 3.584-8 8.005-8h4.366c4.49 0 8.129 3.64 8.129 8.13 0 2.96-1.607 5.68-4.196 7.11l-8.054 4.46v-3.69h-.067c-4.49.1-8.183-3.51-8.183-8.01zm8.005-6c-3.317 0-6.005 2.69-6.005 6 0 3.37 2.77 6.08 6.138 6.01l.351-.01h1.761v2.3l5.087-2.81c1.951-1.08 3.163-3.13 3.163-5.36 0-3.39-2.744-6.13-6.129-6.13H9.756z"
+                  />
+                </svg>
+              </button>
+              <button class="act retweet">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4.5 3.88l4.432 4.14-1.364 1.46L5.5 7.55V16c0 1.1.896 2 2 2H13v2H7.5c-2.209 0-4-1.79-4-4V7.55L1.432 9.48.068 8.02 4.5 3.88zM16.5 6H11V4h5.5c2.209 0 4 1.79 4 4v8.45l2.068-1.93 1.364 1.46-4.432 4.14-4.432-4.14 1.364-1.46 2.068 1.93V8c0-1.1-.896-2-2-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act like">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M16.697 5.5c-1.222-.06-2.679.51-3.89 2.16l-.805 1.09-.806-1.09C9.984 6.01 8.526 5.44 7.304 5.5c-1.243.07-2.349.78-2.91 1.91-.552 1.12-.633 2.78.479 4.82 1.074 1.97 3.257 4.27 7.129 6.61 3.87-2.34 6.052-4.64 7.126-6.61 1.111-2.04 1.03-3.7.477-4.82-.561-1.13-1.666-1.84-2.908-1.91zm4.187 7.69c-1.351 2.48-4.001 5.12-8.379 7.67l-.503.3-.504-.3c-4.379-2.55-7.029-5.19-8.382-7.67-1.36-2.5-1.41-4.86-.514-6.67.887-1.79 2.647-2.91 4.601-3.01 1.651-.09 3.368.56 4.798 2.01 1.429-1.45 3.146-2.1 4.796-2.01 1.954.1 3.714 1.22 4.601 3.01.896 1.81.846 4.17-.514 6.67z"
+                  />
+                </svg>
+              </button>
+              <button class="act views">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M8.75 21V3h2v18h-2zM18 21V8.5h2V21h-2zM4 21l.004-10h2L6 21H4zm9.248 0v-7h2v7h-2z"
+                  />
+                </svg>
+              </button>
+              <button class="act bookmark">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M4 4.5C4 3.12 5.119 2 6.5 2h11C18.881 2 20 3.12 20 4.5v18.44l-8-5.71-8 5.71V4.5z"
+                  />
+                </svg>
+              </button>
+              <button class="act share">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.59l5.7 5.7-1.41 1.42L13 6.41V16h-2V6.41l-3.3 3.3-1.41-1.42L12 2.59zM21 15l-.02 3.51c0 1.38-1.12 2.49-2.5 2.49H5.5C4.11 21 3 19.88 3 18.5V15h2v3.5c0 .28.22.5.5.5h12.98c.28 0 .5-.22.5-.5L19 15h2z"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </article>
+      </main>
+
+      <aside class="right-col">
+        <!-- للبحث -->
+        <div class="search-warp">
+          <div class="search-icon-warp">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M10.25 3.75c-3.59 0-6.5 2.91-6.5 6.5s2.91 6.5 6.5 6.5c1.795 0 3.419-.726 4.596-1.904 1.178-1.177 1.904-2.801 1.904-4.596 0-3.59-2.91-6.5-6.5-6.5zm-8.5 6.5c0-4.694 3.806-8.5 8.5-8.5s8.5 3.806 8.5 8.5c0 1.986-.682 3.815-1.814 5.262l4.276 4.276a.75.75 0 01-1.06 1.06l-4.276-4.276A8.464 8.464 0 0110.25 18.75c-4.694 0-8.5-3.806-8.5-8.5z"
+              />
+            </svg>
+          </div>
+          <input type="text" class="search-field" placeholder="البحث" />
+        </div>
+        <!-- بريميوم -->
+
+        <div class="premium-card">
+          <div class="premium-head">
+            <div class="premium-title">اشترك في بريميوم</div>
+            <span class="prem-badge">50% خصم</span>
+          </div>
+          <p class="premium-desc">تخلص من الاعلانات</p>
+          <button class="subscribe-btn">اشترك</button>
+        </div>
+
+        <!-- اخبار اليوم -->
+        <div class="widget">
+          <div class="widget-head">
+            <div class="widget-title">اخبار اليوم</div>
+            <div class="widget-close">x</div>
+          </div>
+
+          <div class="news-row">
+            <div class="news-content">
+              <div class="news-source">
+                <div class="src-icon">👨‍💻</div>
+                <span>أخبار منذ يوم </span>
+              </div>
+              <div class="news-title">قصيدة بلقيس</div>
+              <div class="news-count">مليون تغريدة</div>
+            </div>
+          </div>
+
+          <div class="news-row">
+            <div class="news-content">
+              <div class="news-source">
+                <div class="src-icon">👨‍💻</div>
+                <span>أخبار منذ يوم </span>
+              </div>
+              <div class="news-title">قصيدة بلقيس</div>
+              <div class="news-count">مليون تغريدة</div>
+            </div>
+          </div>
+ <div class="news-row">
+            <div class="news-content">
+              <div class="news-source">
+                <div class="src-icon">👨‍💻</div>
+                <span>أخبار منذ يوم </span>
+              </div>
+              <div class="news-title">قصيدة بلقيس</div>
+              <div class="news-count">مليون تغريدة</div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+    </div>
+
+    <!-- Sidebar drawer toggle: adds/removes .active on sidebar + overlay -->
+    <script>
+      (function () {
+        var sidebar = document.querySelector(".sidebar");
+        var menuBtn = document.querySelector(".menu-btn");
+        var overlay = document.querySelector(".sidebar-overlay");
+
+        /* Open or close the mobile sidebar drawer */
+        function setSidebarOpen(isOpen) {
+          sidebar.classList.toggle("active", isOpen);
+          overlay.classList.toggle("active", isOpen);
+          document.body.classList.toggle("sidebar-open", isOpen);
+          overlay.setAttribute("aria-hidden", isOpen ? "false" : "true");
+          menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+          menuBtn.setAttribute(
+            "aria-label",
+            isOpen ? "إغلاق القائمة" : "فتح القائمة"
+          );
+        }
+
+        /* Hamburger click: toggle drawer visibility */
+        menuBtn.addEventListener("click", function () {
+          setSidebarOpen(!sidebar.classList.contains("active"));
+        });
+
+        /* Overlay click: close drawer when tapping outside */
+        overlay.addEventListener("click", function () {
+          setSidebarOpen(false);
+        });
+
+        /* Close drawer when resizing to desktop width */
+        window.addEventListener("resize", function () {
+          if (window.innerWidth > 1024) {
+            setSidebarOpen(false);
+          }
+        });
+
+        /* Close drawer after selecting a nav link on mobile */
+        sidebar.querySelectorAll(".nav-item").forEach(function (link) {
+          link.addEventListener("click", function () {
+            if (window.innerWidth <= 1024) {
+              setSidebarOpen(false);
+            }
+          });
+        });
+      })();
+    </script>
+  </body>
+</html>
