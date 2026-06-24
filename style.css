@@ -12,6 +12,7 @@
   --hover-green: rgba(0, 186, 124, 0.1);
   --hover-red: rgba(244, 33, 46, 0.1);
   --hover-white: rgba(255, 255, 255, 0.1);
+  --icon-social: #38bdf8;
 }
 
 * {
@@ -71,7 +72,7 @@ body {
 .nav-icon-warp svg {
   width: 26px;
   height: 26px;
-  fill: var(--text-white);
+  fill: var(--icon-social);
 }
 .nav-icon-warp{
     width: 26px;
@@ -225,7 +226,7 @@ min-height: 50px;
 .ctool svg{
   width: 20px;
   height: 20px;
-  fill: var(--text-white);
+  fill: var(--icon-social);
 }
 .compose-post-btn{
   background:var(--blue);
@@ -282,6 +283,7 @@ min-height: 50px;
 .x-verified{
   width: 18px;
   height: 18px;
+  fill: var(--icon-social);
 }
 .t-handle{
   font-size: 15px;
@@ -333,7 +335,7 @@ min-height: 50px;
 .act svg{
   width: 16px;
   height: 16px;
-  fill: var(--text-muted);
+  fill: var(--icon-social);
 }
 .act.reply:hover{
  
@@ -397,7 +399,7 @@ min-height: 50px;
 .search-icon-warp svg {
   width: 18px;
   height: 18px;
-  fill: var(--text-muted);
+  fill: var(--icon-social);
 }
 
 .search-field{
@@ -544,13 +546,6 @@ margin-bottom: 4px;
   margin-top:4px;
 }
 
-/* ============================================
-   RESPONSIVE LAYOUT
-   ≥1265px  : 3-column desktop (default)
-   1024–1264: 3-column compact
-   <1024px   : drawer sidebar, full-width feed, right-col stacked below feed
-   <768px    : vertical mobile, pinned top bar
-   ============================================ */
 
 /* Hamburger + overlay: hidden on desktop */
 .mobile-top-bar {
@@ -1047,4 +1042,21 @@ body.sidebar-open {
     padding: 2px 4px;
     font-size: 11px;
   }
+}
+/**/
+.footer-socials {
+  display: flex;
+  gap: 15px; 
+}
+
+.social-btn {
+  text-decoration: none;
+  color: #38bdf8;
+  font-size: 20px;
+  transition: color 0.3s ease;
+}
+
+.social-btn:hover {
+  color: #38bdf8;
+  opacity: 0.85;
 }
